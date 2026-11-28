@@ -7,7 +7,7 @@ Upload any PDF, read it in the browser and ask questions about it. Every answer 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-exact_search-0467DF)
-![Tests](https://img.shields.io/badge/tests-81_passing-2ea043)
+![Tests](https://img.shields.io/badge/tests-98_passing-2ea043)
 ![Hosting](https://img.shields.io/badge/hosting-Render_free-46E3B7)
 
 <p align="center">
